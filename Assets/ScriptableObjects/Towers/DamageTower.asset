@@ -19,7 +19,7 @@ MonoBehaviour:
   sellValue: 75
   range: 6
   fireRate: 10
-  damage: 10
+  damage: 7
   projectileSpeed: 100
   targetMode: 0
   effectType: 0

@@ -23,7 +23,7 @@ MonoBehaviour:
   projectileSpeed: 50
   targetMode: 2
   effectType: 1
-  slowMultiplier: 0.7
+  slowMultiplier: 0.6
   slowDuration: 300
   poisonDamagePerTick: 2
   poisonDuration: 4
@@ -45,25 +45,7 @@ MonoBehaviour:
     fireRateBonus: 1
     splashDamageBonus: 0
     splashRadiusBonus: 0
-    slowMultiplierBonus: -0.2
-    slowDurationBonus: 0
-    poisonDamagePerTickBonus: 0
-    poisonDurationBonus: 0
-    poisonTickRateMultiplier: 0
-    stunDurationBonus: 0
-    burnDamagePerTickBonus: 0
-    burnDurationBonus: 0
-    burnTickRateMultiplier: 0
-    resourceGainBonus: 0
-    resourceIntervalMultiplier: 0
-  - levelName: Level 2
-    upgradeCost: 150
-    damageBonus: 0
-    rangeBonus: 1
-    fireRateBonus: 1
-    splashDamageBonus: 0
-    splashRadiusBonus: 0
-    slowMultiplierBonus: -0.2
+    slowMultiplierBonus: -0.15
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0
@@ -81,7 +63,7 @@ MonoBehaviour:
     fireRateBonus: 1
     splashDamageBonus: 0
     splashRadiusBonus: 0
-    slowMultiplierBonus: -0.2
+    slowMultiplierBonus: -0.15
     slowDurationBonus: 0
     poisonDamagePerTickBonus: 0
     poisonDurationBonus: 0

@@ -543,7 +543,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 467f47394ca10964eb18493ea4e1c99d, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ResourceManager
-  startingResources: 10000
+  startingResources: 200
   resourcesText: {fileID: 1526947618}
 --- !u!1 &265142204
 GameObject:
@@ -1676,6 +1676,8 @@ MonoBehaviour:
   waves:
   - {fileID: 11400000, guid: 42ed8e6a65bca5743adf212a41ae7eaf, type: 2}
   - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
+  - {fileID: 11400000, guid: 10fa0cc9a2bcf744eb4844e555e6fb6a, type: 2}
+  - {fileID: 11400000, guid: 14450e164bbe77f4e8cc1f8bf634e692, type: 2}
   spawnPoint: {fileID: 2067585770}
   pathPoints:
   - {fileID: 307475428}
@@ -7484,7 +7486,7 @@ Transform:
   m_GameObject: {fileID: 2067585769}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1100.4738, y: -862.95306, z: 0}
+  m_LocalPosition: {x: -1099.02, y: -862.95306, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []

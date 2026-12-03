@@ -19,7 +19,7 @@ MonoBehaviour:
   sellValue: 75
   range: 7.5
   fireRate: 0.5
-  damage: 50
+  damage: 100
   projectileSpeed: 50
   targetMode: 3
   effectType: 5
@@ -32,7 +32,7 @@ MonoBehaviour:
   splashDamage: 10
   splashImpactPrefab: {fileID: 827713800285731280, guid: c339da8396c4b5c49b767d055b6d8b98, type: 3}
   stunDuration: 1
-  burnDamagePerTick: 10
+  burnDamagePerTick: 12
   burnDuration: 1.5
   burnTickRate: 0.1
   resourceGain: 5
