@@ -1678,6 +1678,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: f798bcb5042d9904996373f5f5834683, type: 2}
   - {fileID: 11400000, guid: 10fa0cc9a2bcf744eb4844e555e6fb6a, type: 2}
   - {fileID: 11400000, guid: 14450e164bbe77f4e8cc1f8bf634e692, type: 2}
+  - {fileID: 11400000, guid: 67a9163962ca7c347bd13713b84e3e88, type: 2}
   spawnPoint: {fileID: 2067585770}
   pathPoints:
   - {fileID: 307475428}
