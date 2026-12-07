@@ -47,6 +47,8 @@ public class Enemy : MonoBehaviour
 
         if (spriteRenderer != null)
             originalColor = spriteRenderer.color;
+        
+        
     }
 
     public void Init(

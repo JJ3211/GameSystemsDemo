@@ -23,7 +23,7 @@ MonoBehaviour:
   projectileSpeed: 50
   targetMode: 2
   effectType: 1
-  slowMultiplier: 0.6
+  slowMultiplier: 0.5
   slowDuration: 300
   poisonDamagePerTick: 2
   poisonDuration: 4

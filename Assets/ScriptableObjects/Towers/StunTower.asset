@@ -24,7 +24,7 @@ MonoBehaviour:
   targetMode: 2
   effectType: 1
   slowMultiplier: 0.1
-  slowDuration: 1.5
+  slowDuration: 1.8
   poisonDamagePerTick: 2
   poisonDuration: 4
   poisonTickRate: 1
