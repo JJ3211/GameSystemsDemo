@@ -37,40 +37,4 @@ MonoBehaviour:
   burnTickRate: 0.1
   resourceGain: 5
   resourceInterval: 5
-  upgradeLevels:
-  - levelName: Level 2
-    upgradeCost: 150
-    damageBonus: 20
-    rangeBonus: 0.5
-    fireRateBonus: 0
-    splashDamageBonus: 0
-    splashRadiusBonus: 0
-    slowMultiplierBonus: 0
-    slowDurationBonus: 0
-    poisonDamagePerTickBonus: 0
-    poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
-    stunDurationBonus: 0
-    burnDamagePerTickBonus: 5
-    burnDurationBonus: 0
-    burnTickRateMultiplier: 1
-    resourceGainBonus: 0
-    resourceIntervalMultiplier: 0
-  - levelName: Level 3
-    upgradeCost: 250
-    damageBonus: 50
-    rangeBonus: 0.5
-    fireRateBonus: 0
-    splashDamageBonus: 0
-    splashRadiusBonus: 0
-    slowMultiplierBonus: 0
-    slowDurationBonus: 0
-    poisonDamagePerTickBonus: 0
-    poisonDurationBonus: 0
-    poisonTickRateMultiplier: 1
-    stunDurationBonus: 0
-    burnDamagePerTickBonus: 20
-    burnDurationBonus: 0
-    burnTickRateMultiplier: 1
-    resourceGainBonus: 0
-    resourceIntervalMultiplier: 0
+  upgradeLevels: []
